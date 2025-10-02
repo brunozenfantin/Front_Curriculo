@@ -1,0 +1,60 @@
+
+body {
+  margin: 0;
+  font-family:  'Trebuchet MS', sans-serif;
+}
+
+
+#Container {
+  width: 100%;
+  margin: 0 ;
+  background: #fefeff;
+}
+
+#Topo h1 {
+    text-align: center;
+}
+
+
+#Navegacao {
+  list-style: none;
+  padding: 10px 0 10px 40px;
+  display: flex;
+  gap: 60px;
+}
+
+#Navegacao a:hover {
+  background: #555;      
+  color: white;
+  border-radius: 10px;         
+}
+
+#Navegacao a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+
+#Conteudo {
+  display: flex;   
+  padding: 20px;
+}
+
+#primario {
+  flex: 2;           
+  padding: 15px;
+  border-radius: 8px;
+}
+
+#secundario {
+  flex: 1;             
+  background: #dbd7d7;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+#secundario img {
+  max-width: 100%;
+  border-radius: 10px;
+}
